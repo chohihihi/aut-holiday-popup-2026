@@ -31,7 +31,7 @@
     --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
   }
   *{box-sizing:border-box;-webkit-text-size-adjust:100%}
-  html{scroll-behavior:smooth}
+  html{-webkit-tap-highlight-color:transparent}
   body{
     margin:0;
     background:var(--paper);
@@ -247,9 +247,6 @@
     .card{padding:26px 24px 28px}
     .fact{grid-template-columns:56px 1fr}
     .card h2{font-size:23px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
   }
   @media print{
     body{background:#fff}
@@ -469,7 +466,7 @@
     <p class="save">저장·공유 환영 📌</p>
     <a class="ig" href="https://www.instagram.com/aut_magazine/" target="_blank" rel="noopener"><span class="dot"></span>@aut_magazine</a>
     <p class="fine">일정·예약 방식은 주최 측 사정으로 변경될 수 있습니다. 방문 전 각 브랜드 공식 채널에서 최신 안내를 확인하세요.<br>© 2026 @aut_magazine</p>
-    <a class="top" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+    <a class="top" href="#top">Back to top ↑</a>
   </footer>
 
 </div>
